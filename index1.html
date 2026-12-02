@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antojitos Lety</title>
+<style>
+body {
+  background-color: #f6f3ea;
+  color: #23301f;
+  font-family: Georgia, serif;
+  text-align: center;
+  margin: 0;
+}
+
+header {
+  background-color: #2f5d3a;
+  color: white;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 48px;
+  margin: 0;
+}
+
+.lema {
+  background-color: #d9534a;
+  display: inline-block;
+  padding: 8px;
+  margin-top: 10px;
+}
+
+.boton {
+  background-color: #e8b923;
+  color: black;
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 20px;
+  text-decoration: none;
+}
+
+h2 {
+  color: #2f5d3a;
+  font-size: 30px;
+}
+
+.tarjeta {
+  background-color: white;
+  border: 2px solid #2f5d3a;
+  display: inline-block;
+  width: 220px;
+  margin: 10px;
+  padding-bottom: 10px;
+}
+
+.foto {
+  height: 160px;
+  background-size: cover;
+}
+
+h3 {
+  color: #d9534a;
+  font-size: 20px;
+}
+
+.tarjeta p {
+  font-size: 15px;
+  margin: 5px;
+}
+
+.horarios {
+  background-color: white;
+  border: 2px solid #e8b923;
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.horarios h2 {
+  margin-top: 0;
+}
+
+.horarios p {
+  font-size: 18px;
+  margin: 8px;
+}
+
+.pedidos {
+  background-color: #2f5d3a;
+  color: white;
+  padding: 20px;
+  margin: 30px;
+}
+
+.pedidos h2 {
+  color: white;
+}
+
+.pedidos a {
+  color: #e8b923;
+  font-size: 30px;
+  text-decoration: none;
+}
+
+footer {
+  background-color: #2f5d3a;
+  color: white;
+  padding: 15px;
+}
+</style>
+<link rel="stylesheet" href="imagenes.css">
+</head>
+<body>
+
+<header>
+  <h1>Antojitos Lety</h1>
+  <div class="lema">Los mejores de la región</div><br>
+  <a class="boton" href="tel:+527387252947">Llama y haz tu pedido</a>
+</header>
+
+<h2>Nuestro menú</h2>
+
+<div>
+    <div class="tarjeta">
+      <div class="foto f-enchiladas-verdes" role="img" aria-label="Enchiladas verdes"></div>
+      <h3>Enchiladas verdes</h3>
+      <p>Verdes</p>
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-enchiladas-rojas" role="img" aria-label="Enchiladas rojas"></div>
+      <h3>Enchiladas rojas</h3>
+      <p>Rojas</p>
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-tacos" role="img" aria-label="Tacos dorados"></div>
+      <h3>Tacos dorados</h3>
+      <p>Verdes y rojos</p>
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-tostadas" role="img" aria-label="Tostadas"></div>
+      <h3>Tostadas</h3>
+      <p>Papa, frijol y tinga</p>
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-pambazos" role="img" aria-label="Pambazos"></div>
+      <h3>Pambazos</h3>
+      <p>Papa y frijol, con pollo, huevo o mollejas</p>
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-sopes" role="img" aria-label="Sopes"></div>
+      <h3>Sopes</h3>
+      <p>Pollo, huevo o mollejas</p>
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-quesadillas" role="img" aria-label="Quesadillas"></div>
+      <h3>Quesadillas</h3>
+      <p>Tinga y queso</p>
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-tostadas-de-pata" role="img" aria-label="Tostadas de pata"></div>
+      <h3>Tostadas de pata</h3>
+      
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-mollejas" role="img" aria-label="Mollejas preparadas"></div>
+      <h3>Mollejas preparadas</h3>
+      
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-pollo" role="img" aria-label="Pollo frito o preparado"></div>
+      <h3>Pollo frito o preparado</h3>
+      
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-flan" role="img" aria-label="Flan"></div>
+      <h3>Flan</h3>
+      <p>Postre</p>
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-gelatina" role="img" aria-label="Gelatinas"></div>
+      <h3>Gelatinas</h3>
+      <p>Postre</p>
+    </div>
+    <div class="tarjeta">
+      <div class="foto f-refrescos" role="img" aria-label="Refrescos y jugos"></div>
+      <h3>Refrescos y jugos</h3>
+      <p>Para acompañar</p>
+    </div>
+</div>
+
+<div class="horarios">
+  <h2>Horarios</h2>
+  <p><b>Viernes y sábados</b><br>6:00 pm a 11:00 pm</p>
+  <p><b>Domingos</b><br>4:00 pm a 10:00 pm</p>
+</div>
+
+<div class="pedidos">
+  <h2>Pedidos</h2>
+  <a href="tel:+527387252947">(738) 72 5 29 47</a>
+</div>
+
+<footer>© Antojitos Lety</footer>
+
+</body>
+</html>
